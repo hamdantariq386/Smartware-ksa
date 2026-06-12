@@ -1,0 +1,178 @@
+.mockups-section {
+  padding: 120px 8%;
+  background: #f7f7f7;
+}
+
+.mockups-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 70px;
+}
+
+.mockups-header span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2563eb;
+  letter-spacing: 1px;
+}
+
+.mockups-header h2 {
+  font-size: 48px;
+  margin: 10px 0;
+  color: #111;
+}
+
+.mockups-header p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.mockups-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.mockup-card {
+  background: transparent;
+}
+
+.mockup-image {
+  background: #fff;
+  border: 1px solid #dfe3e8;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+.mockup-image:hover {
+  transform: translateY(-20px);
+}
+
+.mockup-image img {
+  width: 100%;
+  display: block;
+}
+
+.mockup-footer {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mockup-footer h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+}
+
+.mockup-tags {
+  display: flex;
+  gap: 10px;
+}
+
+.mockup-tags span {
+  padding: 6px 12px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .mockups-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mockups-header h2 {
+    font-size: 36px;
+  }
+
+  .mockup-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+.mockup-image {
+  position: relative;
+  background: #fff;
+  border: 1px solid #dfe3e8;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 20px;
+  transition: 0.5 ease;
+}
+
+.mockup-image img {
+  width: 100%;
+  display: block;
+}
+
+.image-arrow {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+
+  width: 50px;
+  height: 50px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #111;
+  color: #fff;
+
+  font-size: 22px;
+  cursor: pointer;
+
+  opacity: 0;
+  transform: translateY(15px);
+
+  transition: all 0.70s ease;
+}
+
+.mockup-card:hover .image-arrow {
+  opacity: 1;
+  transform: translateY(0) rotate(45deg);
+}
+
+.image-arrow:hover {
+  background: #2563eb;
+}
+
+
+
+
+
+.mockups-section {
+  padding: 120px 8%;
+  background: var(--section-alt);
+}
+
+.mockups-header h2 {
+  color: var(--text);
+}
+
+.mockups-header p {
+  color: var(--muted);
+}
+
+.mockup-image {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.mockup-tags span {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.mockup-footer h3 {
+  color: var(--text);
+}

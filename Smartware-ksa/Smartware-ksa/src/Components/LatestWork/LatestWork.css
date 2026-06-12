@@ -1,0 +1,183 @@
+.latest-work {
+  padding: 120px 8%;
+  background: #fff;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.section-header span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.section-header h2 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.section-header p {
+  color: #666;
+}
+
+.timeline {
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: #60a5fa;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 120px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border: 3px solid #3b82f6;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.project-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.timeline-item.right .project-content {
+  flex-direction: row-reverse;
+}
+
+.project-info {
+  width: 50%;
+}
+
+.project-preview {
+  width: 50%;
+}
+
+.project-preview {
+  width: 50%;
+  height: 550px;
+  overflow: hidden;
+}
+
+.website-preview iframe {
+  width: 1440px;
+  height: 1200px;
+  border: none;
+  transform-origin: top left;
+}
+
+.project-info span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.project-info h3 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.project-info p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.project-info button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.project-image img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+@media (max-width: 992px) {
+  .project-content,
+  .timeline-item.right .project-content {
+    flex-direction: column;
+  }
+
+  .project-info,
+  .project-preview {
+    width: 100%;
+  }
+
+  .timeline::before,
+  .timeline-dot {
+    display: none;
+  }
+}
+
+
+
+.latest-work {
+  padding: 120px 8%;
+  background: var(--bg);
+}
+
+.section-header span {
+  color: var(--primary);
+}
+
+.section-header h2 {
+  color: var(--text);
+}
+
+.section-header p {
+  color: var(--muted);
+}
+
+.timeline::before {
+  background: var(--primary);
+}
+
+.timeline-dot {
+  background: var(--bg);
+  border: 3px solid var(--secondary);
+}
+
+.project-info span {
+  color: var(--primary);
+}
+
+.project-info h3 {
+  color: var(--text);
+}
+
+.project-info p {
+  color: var(--muted);
+}
+
+.project-info button {
+  background: var(--secondary);
+  color: white;
+}

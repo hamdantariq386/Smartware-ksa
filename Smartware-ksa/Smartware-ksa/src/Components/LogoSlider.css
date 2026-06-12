@@ -1,0 +1,59 @@
+.logo-slider-wrapper {
+  margin-top: 40px;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.logo-slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.slide-track {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  animation: scroll 20s linear infinite;
+}
+
+.logo-item {
+  height: 60px;
+  width: auto;
+}
+
+.fade-left,
+.fade-right {
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.logo-slider {
+  position: relative;
+  z-index: 0;
+}
+
+.fade-left {
+  left: 0;
+  background: linear-gradient(to right, #fff, transparent);
+}
+
+.fade-right {
+  right: 0;
+  background: linear-gradient(to left, #fff, transparent);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
